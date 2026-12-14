@@ -1,0 +1,7 @@
+metric,openai_sdk_baseline,mtp_v1
+integration_loc,129,10
+implementation_hours,22,3
+cases,16,16
+successful_summaries,16,16
+failures,0,0
+cases_requiring_retry,0,N/A - internal retries uninstrumented

@@ -1,0 +1,4 @@
+# Direct dependencies and installed versions found in the original archived Windows environment.
+# Original environment: CPython 3.13.2. Not independently installed or exercised for this release.
+openai==2.24.0
+byllm==0.5.1
